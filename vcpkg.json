@@ -1,0 +1,9 @@
+{
+  "name": "physics-engine-demo",
+  "version": "1.0.0",
+  "dependencies": [
+    "sdl2",
+    "glew",
+    "glm"
+  ]
+}
